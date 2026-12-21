@@ -1,4 +1,4 @@
-# CodeAlpha Task 2: Stock Portfolio Tracker
+# Stock Portfolio Tracker
 # Add the stocks you own and how many shares of each.
 # The program works out the value of each holding, its share of the portfolio
 # and the total investment. You can remove stocks and save the report.
